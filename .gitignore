@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Model weights / cache (auto-downloaded by insightface)
+.insightface/
+
+# Data & generated outputs (don't commit the dataset or results)
+data/input_images/*
+!data/input_images/.gitkeep
+output/*
+!output/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db

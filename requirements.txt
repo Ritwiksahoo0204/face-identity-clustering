@@ -1,0 +1,10 @@
+insightface==0.7.3
+onnxruntime==1.18.1
+opencv-python==4.10.0.84
+numpy==1.26.4
+scikit-learn==1.5.1
+scipy==1.13.1
+tqdm==4.66.4
+Pillow==10.4.0
+streamlit==1.37.1
+pandas==2.2.2
